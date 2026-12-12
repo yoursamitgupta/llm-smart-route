@@ -1,0 +1,28 @@
+{
+  "name": "llm-smart-route",
+  "version": "0.1.0",
+  "description": "OpenAI-compatible LLM cost & latency router with local semantic caching and complexity-based Ollama/frontier routing",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "llm-smart-route": "./bin/llm-smart-route.ts"
+  },
+  "scripts": {
+    "test": "node --test test/suite.test.ts",
+    "demo": "node bin/llm-smart-route.ts demo",
+    "benchmark": "node benchmarks/run.ts"
+  },
+  "keywords": [
+    "llm-router",
+    "semantic-cache",
+    "openai-proxy",
+    "ollama",
+    "finops",
+    "ai-gateway"
+  ],
+  "author": "Amit Kumar Gupta",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
