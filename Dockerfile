@@ -1,9 +1,9 @@
-FROM node:22-alpine
+FROM python:3.12-slim
 WORKDIR /app
-COPY package.json tsconfig.json ./
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
 COPY src ./src
-COPY bin ./bin
 COPY benchmarks ./benchmarks
+ENV PYTHONPATH=/app/src
 EXPOSE 8788
-ENTRYPOINT ["node", "bin/llm-smart-route.ts"]
-CMD ["serve", "--port", "8788"]
+CMD ["uvicorn", "llm_smart_route.fastapi_app:app", "--host", "0.0.0.0", "--port", "8788"]

@@ -1,0 +1,12 @@
+services:
+  llm-smart-route:
+    build: .
+    ports:
+      - "8788:8788"
+    environment:
+      - SMART_ROUTE_DB=/data/smart_route_cache.db
+    volumes:
+      - smart_route_data:/data
+
+volumes:
+  smart_route_data:
