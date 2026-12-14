@@ -7,4 +7,4 @@
 - **Zero hidden telemetry:** No usage data leaves your environment.
 
 ## Reporting a Vulnerability
-Please report security issues privately to **amitgupta.tci@gmail.com**.
+Please report security issues privately to **32707843+yoursamitgupta@users.noreply.github.com**.
